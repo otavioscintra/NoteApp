@@ -10,6 +10,7 @@
     
     <footer>
         <form action="{{ url_for('logout')}}" method="POST">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
             <button type="submit">Sair</button>
         </form>
     </footer>
